@@ -1,3 +1,4 @@
+import { asset } from '../../lib/asset';
 import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 
@@ -8,7 +9,7 @@ import { ArrowUpRight } from 'lucide-react';
  */
 export default function ProductTile({ item, groupLabel, labels }) {
   const [failed, setFailed] = useState(false);
-  const thumb = failed ? '/assets/images/placeholder.svg' : `${item.m}_300x300.jpg`;
+  const thumb = failed ? asset('assets/images/placeholder.svg') : `${item.m}_300x300.jpg`;
 
   return (
     <article className="tile" data-component="catalog-tile">

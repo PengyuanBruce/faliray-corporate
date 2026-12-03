@@ -1,3 +1,4 @@
+import { asset } from '../../lib/asset';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useLang } from '../../context/LanguageContext';
@@ -30,7 +31,7 @@ export default function Capability() {
 
           <figure className="capability__figure">
             <img
-              src="/assets/images/factory-steel-line.webp"
+              src={asset('assets/images/factory-steel-line.webp')}
               alt="Steel frame production line inside the factory hall with welded floor frames on jigs"
               width="2048"
               height="1376"

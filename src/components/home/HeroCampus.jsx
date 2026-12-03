@@ -1,3 +1,4 @@
+import { asset } from '../../lib/asset';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpRight, X } from 'lucide-react';
@@ -39,7 +40,7 @@ export default function HeroCampus() {
       <div className="hero__stage">
         <img
           className="hero__media"
-          src="/assets/images/campus-hero.webp"
+          src={asset('assets/images/campus-hero.webp')}
           alt="Aerial view of the container building campus: steel workshop, panel hall, gantry cranes and rows of finished modules along a central road"
           width="2048"
           height="1152"

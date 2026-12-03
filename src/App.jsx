@@ -7,6 +7,7 @@ import HomePage from './pages/HomePage';
 import ProductsPage from './pages/ProductsPage';
 import AboutPage from './pages/AboutPage';
 import NotFoundPage from './pages/NotFoundPage';
+import { routerBasename } from './lib/asset';
 
 /**
  * Scrolls to the in-page anchor carried in the URL (#quote, #capability, #insights)
@@ -43,7 +44,7 @@ function SkipLink() {
 export default function App() {
   return (
     <LanguageProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={routerBasename}>
         <SkipLink />
         <RouteScroll />
         <SiteHeader />

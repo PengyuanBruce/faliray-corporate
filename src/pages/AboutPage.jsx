@@ -1,3 +1,4 @@
+import { asset } from '../lib/asset';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import { useLang } from '../context/LanguageContext';
@@ -5,19 +6,19 @@ import { useLang } from '../context/LanguageContext';
 const CHAPTER_IMAGES = [
   null,
   {
-    src: '/assets/images/campus-hero.webp',
+    src: asset('assets/images/campus-hero.webp'),
     alt: 'Aerial view of the modular building campus with workshops and the load-out yard',
     width: '2048',
     height: '1152'
   },
   {
-    src: '/assets/images/factory-steel-line.webp',
+    src: asset('assets/images/factory-steel-line.webp'),
     alt: 'Welded steel floor frames on jigs inside the production hall',
     width: '2048',
     height: '1376'
   },
   {
-    src: '/assets/images/factory-loadout-yard.webp',
+    src: asset('assets/images/factory-loadout-yard.webp'),
     alt: 'Finished container modules staged in the yard under a gantry crane at dusk',
     width: '2048',
     height: '1376'

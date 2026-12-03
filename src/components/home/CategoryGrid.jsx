@@ -1,3 +1,4 @@
+import { asset } from '../../lib/asset';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
@@ -7,7 +8,7 @@ import categories from '../../data/categories.json';
 
 function CategoryCard({ entry, index, name, labels }) {
   const [failed, setFailed] = useState(false);
-  const thumb = failed ? '/assets/images/placeholder.svg' : `${entry.image}_300x300.jpg`;
+  const thumb = failed ? asset('assets/images/placeholder.svg') : `${entry.image}_300x300.jpg`;
 
   return (
     <Link className="category-card" to={`/products?group=${entry.slug}`} data-component="category-card">
