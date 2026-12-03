@@ -53,3 +53,20 @@ ASSETS.md                      image manifest and sources
 - No phone number, email or street address is invented: sales contact routes to the store's Alibaba inquiry page until real details are supplied.
 - Buyer feedback, industry notes and the opening design copy are editorial placeholders for the client to replace with verified material.
 - Product and factory photographs in `public/assets/images/` are AI concept visuals; the catalogue uses the store's real product photos.
+
+## Deployment
+
+Live site: <https://pengyuanbruce.github.io/faliray-corporate/>
+
+GitHub Pages serves the gh-pages branch (built output only). To redeploy:
+
+```powershell
+$env:VITE_BASE = "/faliray-corporate/"
+npm run build
+# copy dist/ to the gh-pages branch root, duplicate index.html as 404.html, add .nojekyll
+```
+
+VITE_BASE mounts the app under the repository sub-path; local 
+pm run dev still serves from /.
+
+Because this is a client-side SPA on Pages, deep links such as /products render correctly through 404.html but respond with HTTP 404. Hosting with rewrite support (Accio site hosting, Netlify, Vercel) removes that limitation.

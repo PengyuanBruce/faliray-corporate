@@ -1,14 +1,15 @@
 {
   "schemaVersion": 2,
   "siteId": "vitruvhsf5qvujdc",
-  "siteIdSyncStatus": "synced",
   "name": "faliray-corporate",
   "kind": "react-vite",
   "devCommand": "vite",
   "buildCommand": "vite build",
   "outputDir": "dist",
   "entry": "index.html",
-  "databaseUrl": "",
   "createdBy": "accio-site-builder",
-  "createdAt": "2026-12-03T01:14:39.567Z"
+  "createdAt": "2026-12-03T01:14:39.567Z",
+  "siteIdSyncStatus": "synced",
+  "installedAt": "2026-12-03T03:37:51.998Z",
+  "databaseUrl": ""
 }
